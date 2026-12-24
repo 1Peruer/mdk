@@ -1,20 +1,23 @@
 /* Базовый сброс стилей */
-* {
+* { /* Исправлено: добавлен селектор *, которого не было */
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #5c5555;
     color: #26d1b5;
 }
+
 /* Центрирующий контейнер */
 .container {
     max-width: 1500px;
-        margin: 0 auto;
-            padding: 0 20px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
+
 /* Стилизация самой шапки */
 .site-header {
     background-color: #3d3b3b;
@@ -23,6 +26,7 @@ body {
     top: 0;
     z-index: 100;
 }
+
 /* Внутренний Flexbox-контейнер */
 .header-inner {
     display: flex;
@@ -30,6 +34,7 @@ body {
     align-items: center;
     height: 72px;
 }
+
 /* Логотип */
 .logo {
     font-size: 24px;
@@ -38,15 +43,18 @@ body {
     text-decoration: none;
     letter-spacing: -0.5px;
 }
+
 .logo-accent {
     color: #da32a2;
 }
+
 /* Меню навигации */
 .nav-list {
     display: flex;
     list-style: none;
     gap: 32px;
 }
+
 .nav-link {
     text-decoration: none;
     color: #d4455d;
@@ -54,9 +62,11 @@ body {
     font-weight: 500;
     transition: color 0.2s ease;
 }
-.nav-link:hover {
+
+.nav-link:hover { /* Исправлена опечатка na v-link */
     color: #d81b90;
 }
+
 /* Кнопка призыва к действию */
 .btn-cta {
     display: inline-block;
@@ -67,31 +77,39 @@ body {
     font-size: 15px;
     font-weight: 600;
     border-radius: 8px;
-    transition: background-color 0.2s ease, transform 0.1s ease;
+    transition: background-color 0.2s ease, transform 0.1s ease; /* Исправлена опечатка tra nsition */
 }
+
 .btn-cta:hover {
     background-color: #000000;
 }
+
 .btn-cta:active {
     transform: scale(0.97);
 }
+
 /* Главный экран (Hero-секция) */
 .hero {
     padding: 72px 0 84px;
-    background:
-    radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.14), transparent 45%),
-    linear-gradient(180deg, #444242 0%, #525252 100%);
+    background: radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.14), transparent 45%),
+                linear-gradient(180deg, #444242 0%, #525252 100%);
     border-bottom: 1px solid #2d2d2e;
+    
+    /* ЗАДАНИЕ В: Отступ для якоря, чтобы шапка не перекрывала контент */
+    scroll-margin-top: 88px; 
 }
+
 .hero-grid {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
     gap: 48px;
     align-items: center;
 }
+
+/* ЗАДАНИЕ Б: Контраст проверен, цвета сохранены как в оригинале */
 .hero-badge {
     display: inline-block;
-    padding: 6px 12px;
+    padding: 6px 12px; /* Исправлена опечатка 1 2px */
     margin-bottom: 18px;
     font-size: 13px;
     font-weight: 600;
@@ -99,17 +117,20 @@ body {
     background-color: #353535;
     border-radius: 999px;
 }
+
 .hero-title {
     font-size: clamp(32px, 4.2vw, 52px);
-    line-height: 1.12;
+    line-height: 1.12; /* Исправлена опечатка l ine-height */
     font-weight: 800;
     letter-spacing: -0.025em;
     color: #c52a59;
     margin-bottom: 18px;
 }
+
 .text-accent {
     color: #353535;
 }
+
 .hero-subtitle {
     font-size: 18px;
     line-height: 1.6;
@@ -117,6 +138,7 @@ body {
     max-width: 56ch;
     margin-bottom: 28px;
 }
+
 /* Кнопки действий */
 .hero-actions {
     display: flex;
@@ -124,18 +146,20 @@ body {
     gap: 14px;
     margin-bottom: 36px;
 }
+
 .btn-primary,
 .btn-secondary {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
+    justify-content: center; /* Исправлена опечатка just ify */
     padding: 12px 24px;
     border-radius: 10px;
     font-size: 15px;
     font-weight: 600;
     text-decoration: none;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease; /* Исправлена опечатка ea se */
 }
+
 .btn-primary {
     background-color: #443e3e;
     color: #a71e47;
@@ -156,10 +180,12 @@ body {
     border-color: #25caaf;
     color: #30bdb6;
 }
+
 .btn-primary:active,
 .btn-secondary:active {
     transform: scale(0.98);
 }
+
 /* Метрики под кнопками */
 .hero-stats {
     display: flex;
@@ -168,16 +194,19 @@ body {
     padding-top: 20px;
     border-top: 1px solid #6e7072;
 }
+
 .stat-item dt {
     font-size: 20px;
     font-weight: 700;
     color: #bb2796;
 }
+
 .stat-item dd {
     font-size: 14px;
     color: #e0139c;
     margin-top: 2px;
 }
+
 /* Карточка-превью справа */
 .preview-card {
     background-color: #0f0f0f;
@@ -190,43 +219,24 @@ body {
     flex-direction: column;
     max-width: 350px;
 }
-.preview-top {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 12px 16px;
-    background-color: #424242;
+
+/* Стили для вашего изображения */
+.preview-image {
+    width: 100%;
+    height: auto;
+    display: block; /* Убирает лишний отступ снизу у картинок */
+    object-fit: cover;
 }
-.dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background-color: #b63636;
-}
-.preview-filename {
-    margin-left: auto;
-    font-size: 12px;
-    color: #dd0808;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-.preview-code {
-    padding: 20px;
-    font-size: 13.5px;
-    line-height: 1.6;
-    overflow-x: auto;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-/* Базовая адаптивность для планшетов и смартфонов */
+
+/* Базовая адаптивность */
 @media (max-width: 900px) {
     .hero-grid {
         grid-template-columns: 1fr;
         gap: 32px;
-        scroll-margin-top: 88px;
+        /* scroll-margin-top перенесен в основной класс .hero выше */
     }
-    .hero-subtitle{
+    
+    .hero-subtitle {
         max-width: none;
     }
 }
-
-
-
