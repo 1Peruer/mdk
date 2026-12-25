@@ -1,5 +1,5 @@
 /* Базовый сброс стилей */
-* { /* Исправлено: добавлен селектор *, которого не было */
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -7,21 +7,21 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #5c5555;
-    color: #26d1b5;
+    background-color: #f4f6f8;
+    color: #1f2937;
 }
 
-/* Центрирующий контейнер */
-.container {
-    max-width: 1500px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
+ /* Центрирующий контейнер */
+ .container {
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
 
 /* Стилизация самой шапки */
 .site-header {
-    background-color: #3d3b3b;
-    box-shadow: 0 2px 10px rgba(50, 51, 51, 0.08);
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -39,13 +39,12 @@ body {
 .logo {
     font-size: 24px;
     font-weight: 800;
-    color: #10b981;
+    color: #111827;
     text-decoration: none;
     letter-spacing: -0.5px;
 }
-
-.logo-accent {
-    color: #da32a2;
+    .logo-accent {
+    color: #2563eb;
 }
 
 /* Меню навигации */
@@ -57,31 +56,31 @@ body {
 
 .nav-link {
     text-decoration: none;
-    color: #d4455d;
+    color: #4b5563;
     font-size: 16px;
     font-weight: 500;
     transition: color 0.2s ease;
 }
 
-.nav-link:hover { /* Исправлена опечатка na v-link */
-    color: #d81b90;
+.nav-link:hover {
+    color: #2563eb;
 }
 
 /* Кнопка призыва к действию */
 .btn-cta {
     display: inline-block;
     padding: 10px 22px;
-    background-color: #000000;
-    color: #e90a0a;
+    background-color: #2563eb;
+    color: #ffffff;
     text-decoration: none;
     font-size: 15px;
     font-weight: 600;
     border-radius: 8px;
-    transition: background-color 0.2s ease, transform 0.1s ease; /* Исправлена опечатка tra nsition */
+    transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
 .btn-cta:hover {
-    background-color: #000000;
+    background-color: #1d4ed8;
 }
 
 .btn-cta:active {
@@ -91,12 +90,10 @@ body {
 /* Главный экран (Hero-секция) */
 .hero {
     padding: 72px 0 84px;
-    background: radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.14), transparent 45%),
-                linear-gradient(180deg, #444242 0%, #525252 100%);
-    border-bottom: 1px solid #2d2d2e;
-    
-    /* ЗАДАНИЕ В: Отступ для якоря, чтобы шапка не перекрывала контент */
-    scroll-margin-top: 88px; 
+    background:
+        radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.14), transparent 45%),
+        linear-gradient(180deg, #ffffff 0%, #f4f6f8 100%);
+    border-bottom: 1px solid #e5e7eb;
 }
 
 .hero-grid {
@@ -106,29 +103,28 @@ body {
     align-items: center;
 }
 
-/* ЗАДАНИЕ Б: Контраст проверен, цвета сохранены как в оригинале */
 .hero-badge {
     display: inline-block;
-    padding: 6px 12px; /* Исправлена опечатка 1 2px */
+    padding: 6px 12px;
     margin-bottom: 18px;
     font-size: 13px;
     font-weight: 600;
-    color: #22d4e0;
-    background-color: #353535;
+    color: #1d4ed8;
+    background-color: #dbeafe;
     border-radius: 999px;
 }
 
 .hero-title {
     font-size: clamp(32px, 4.2vw, 52px);
-    line-height: 1.12; /* Исправлена опечатка l ine-height */
+    line-height: 1.12;
     font-weight: 800;
     letter-spacing: -0.025em;
-    color: #c52a59;
+    color: #111827;
     margin-bottom: 18px;
 }
 
 .text-accent {
-    color: #353535;
+    color: #2563eb;
 }
 
 .hero-subtitle {
@@ -151,92 +147,209 @@ body {
 .btn-secondary {
     display: inline-flex;
     align-items: center;
-    justify-content: center; /* Исправлена опечатка just ify */
+    justify-content: center;
     padding: 12px 24px;
     border-radius: 10px;
     font-size: 15px;
     font-weight: 600;
     text-decoration: none;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease; /* Исправлена опечатка ea se */
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
 }
 
 .btn-primary {
-    background-color: #443e3e;
-    color: #a71e47;
-    border: 1px solid #8da2bb;
+    background-color: #2563eb;
+    color: #ffffff;
+}
+.btn-primary:hover {
+    background-color: #1d4ed8;
 }
 
-.btn-primary:hover {
-    background-color: #1ec52c;
-}
 
 .btn-secondary {
-    background-color: #443e3e;
-    color: #b32246;
-    border: 1px solid #8da2bb;
+    background-color: #ffffff;
+    color: #1f2937;
+    border: 1px solid #cbd5e1;
 }
 
 .btn-secondary:hover {
-    border-color: #25caaf;
-    color: #30bdb6;
+    border-color: #2563eb;
+    color: #2563eb;
 }
-
 .btn-primary:active,
 .btn-secondary:active {
     transform: scale(0.98);
 }
-
 /* Метрики под кнопками */
 .hero-stats {
     display: flex;
     flex-wrap: wrap;
     gap: 28px;
     padding-top: 20px;
-    border-top: 1px solid #6e7072;
+    border-top: 1px solid #e5e7eb;
 }
-
 .stat-item dt {
     font-size: 20px;
     font-weight: 700;
-    color: #bb2796;
+    color: #111827;
 }
-
-.stat-item dd {
+stat-item dd {
     font-size: 14px;
-    color: #e0139c;
+    color: #6b7280;
     margin-top: 2px;
 }
-
 /* Карточка-превью справа */
 .preview-card {
-    background-color: #0f0f0f;
-    color: #29c086;
+    background-color: #0f172a;
+    color: #e2e8f0;
     border-radius: 16px;
     overflow: hidden;
     box-shadow: 0 20px 45px rgba(15, 23, 42, 0.16);
     border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.preview-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background-color: #424242;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #b63636;
+}
+
+.preview-filename {
+    margin-left: auto;
+    font-size: 12px;
+    color: #dd0808;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.preview-code {
+    padding: 20px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (max-width: 900px) {
+.hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.hero-subtitle {
+    max-width: none;
+    }
+}
+/* Секция услуг и преимуществ */
+.services {
+    padding: 84px 0;
+    scroll-margin-top: 84px;
+}
+
+.section-header {
+    max-width: 640px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: clamp(26px, 3.2vw, 38px);
+    line-height: 1.2;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+/* Адаптивная сетка карточек */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* Карточка */
+.service-card {
     display: flex;
     flex-direction: column;
-    max-width: 350px;
+    align-items: flex-start;
+    padding: 28px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-/* Стили для вашего изображения */
-.preview-image {
-    width: 100%;
-    height: auto;
-    display: block; /* Убирает лишний отступ снизу у картинок */
-    object-fit: cover;
+.service-card:hover {
+    transform: translateY(-4px);
+    border-color: #93c5fd;
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.12);
 }
 
-/* Базовая адаптивность */
-@media (max-width: 900px) {
-    .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 32px;
-        /* scroll-margin-top перенесен в основной класс .hero выше */
-    }
-    
-    .hero-subtitle {
-        max-width: none;
-    }
+.card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.card-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4b5563;
+    margin-bottom: 24px;
+}
+
+.card-link {
+    margin-top: auto;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.card-link:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.service-card:focus-within {
+    border-color: #2563eb;
 }

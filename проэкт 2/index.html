@@ -3,18 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Лабораторная работа №1 — Шапка сайта</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+        <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header class="site-header">
         <div class="container header-inner">
             <a href="#" class="logo">
-                Watch<span class="logo-accent">Demo</span>
+                <span class="logo-accent">Watch</span>Demo
             </a>
-            
-            <nav>
+            <nav class="main-nav">
                 <ul class="nav-list">
                     <li><a href="#about" class="nav-link">О проекте</a></li>
                     <li><a href="#services" class="nav-link">Услуги</a></li>
@@ -24,22 +22,21 @@
                     <li><a href="#price" class="nav-link">Цены</a></li>
                 </ul>
             </nav>
-
+    
             <a href="#order" class="btn-cta">Оставить заявку</a>
+    
         </div>
     </header>
-
     <main>
         <section class="hero" id="about">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="hero-badge">Учебный практикум • HTML5 & CSS3</span>     
-                    <h1 class="hero-title"></h1>
-                    <p class="hero-subtitle"></p>
-                    <div class="hero-actions">
-                        <a href="#order" class="btn-primary">Начать проект</a>
-                        <a href="#order" class="btn-primary">Начать проект</a> 
-                    </div>
+                    <span class="hero-badge">Учебный практикум • HTML5 & CSS3</span>
+                    <h1 class="hero-title">
+                        <span class="text-accent">
+                    </h1>
+                    <p class="hero-subtitle">
+                    </p>
                     <dl class="hero-stats">
                         <div class="stat-item">
                             <dt>100%</dt>
@@ -47,28 +44,101 @@
                         </div>
                         <div class="stat-item">
                             <dt>Grid + Flex</dt>
-                            <dd>Современные сетки</dd> 
+                            <dd>Современные сетки</dd>
                         </div>
                         <div class="stat-item">
-                            <dt>60 fps</dt> 
+                            <dt>60 fps</dt>
                             <dd>Плавные состояния</dd>
                         </div>
+                        </header>
+    
+                        <main>
+                            <section class="hero" id="about">
+                                <div class="container hero-grid">
+                                    <div class="hero-content">
+                                        <span class="hero-badge">Учебный практикум • HTML5 & CSS3</span>
+                                        <h1 class="hero-title"></h1>
+                                        <p class="hero-subtitle"></p>
+                                        
                     </dl>
-                </div> 
-
-                <!-- ЗАДАНИЕ А: Заменено содержимое .preview-card на изображение -->
-                <div class="hero-visual" aria-label="Пример структуры макета">
-                    <div class="preview-card">
-                        <img 
-                            src="deko.webp" 
-                            alt="котёнок прикольный" 
-                            class="preview-image"
-                        >
-                    </div>
                 </div>
+            <div class="hero-visual" aria-label="Пример структуры макета">
+                <div class="preview-card">
+                    <div class="preview-top">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="preview-filename">layout.css</span>
+                    </div>
+                    <pre class="preview-code"><code>.hero-grid {
+                                display: grid;
+                                grid-template-columns: 1.15fr 0.85fr;
+                                gap: 48px;
+                                align-items: center;
+                                }</code></pre>
+                </div>
+            </div>
             </div>
         </section>
     </main>
+<div class="preview-card">
+    <img src="orig.jpg" alt="Прикольный котейка">
+</div>
+    </div>
+</div>
+</div>
+    </div>
+    </div>
+    </div>
+    </section>
+    </main>
+    <!-- Секция услуг и преимуществ -->
+    <section class="services" id="services">
+        <div class="container">
+            <!-- Заголовок раздела -->
+            <div class="section-header">
+                <span class="section-eyebrow">Возможности</span>
+                <h2 class="section-title">Услуги и ключевые преимущества</h2>
+                <p class="section-subtitle">
+                    Базовые модули интерфейса, которые легко масштабировать под реальный проект.
+                </p>
+            </div>
+            <!-- Сетка карточек на CSS Grid -->
+            <div class="cards-grid">
+                <article class="service-card">
+                    <div class="card-icon" aria-hidden="true">01</div>
+                    <h3 class="card-title">Семантическая верстка</h3>
+                    <p class="card-text">
+                        Корректная структура документа с использованием HTML5-тегов для доступности,
+                        поддержки и понятной навигации.
+                    </p>
+                    <a href="#order" class="card-link">Подробнее →</a>
+                    <a href="#order" class="card-link">Популярные →</a>
+                </article>
+                <article class="service-card">
+                    <div class="card-icon" aria-hidden="true">02</div>
+                    <h3 class="card-title">Адаптивные сетки Grid</h3>
+                    <p class="card-text">
+                        Равномерное распределение карточек на любых экранах без горизонтального
+                        скролла и лишних правил.
+                    </p>
+                    <a href="#order" class="card-link">Подробнее →</a>
+                    <a href="#order" class="card-link">Популярные →</a>
+                </article>
+                <article class="service-card">
+                    <div class="card-icon" aria-hidden="true">04</div>
+                    <h3 class="card-title">Поддержка и развитие</h3>
+                    <p class="card-text">
+                        Модульные классы и предсказуемые отступы упрощают подключение новых
+                        секций и компонентов.
+                    </p>
+                    <a href="#order" class="card-link">Подробнее →</a>
+                    <a href="#order" class="card-link">Популярные →</a>
+                </article>
+            </div>
+        </div>
+    </section>
 
+    
 </body>
 </html>
